@@ -43,7 +43,10 @@ public class MonkeySort extends Sort {
                 isSorted = sorted(this.unsortedArr);
             }
             long endTime = System.nanoTime();
-            return new SortingDetails(this.unsortedArr, endTime - startTime);
+
+            int[] sortedArray = this.unsortedArr;
+
+            return new SortingDetails(sortedArray, endTime - startTime);
         } else {
             throw new IllegalArgumentException("Array is too long to risk monkey sort. 11 values max.");
         }
