@@ -1,0 +1,33 @@
+
+# Compiled Java files
+*.class
+
+# Maven build output
+target/
+
+# Packaged JARs and executables
+*.jar
+*.exe
+*.msi
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code workspace settings
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated application runtime
+runtime/
