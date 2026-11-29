@@ -40,15 +40,37 @@ public class Main {
         }
 
         System.out.println("Insertion Sort:");
+        System.out.println("Best Case O(n): " + len);
+        System.out.println("Average Case O(n^2): " + len * len);
+        System.out.println("Worst Case O(n^2): " + len * len);
         InsertionSort toSort = new InsertionSort(arr.clone());
         System.out.println(toSort.sort());
 
         System.out.println("\nSelection Sort:");
+        System.out.println("Best Case O(n^2): " + len * len);
+        System.out.println("Average Case O(n^2): " + len * len);
+        System.out.println("Worst Case O(n^2): " + len * len);
         SelectionSort toSort2 = new SelectionSort(arr.clone());
         System.out.println(toSort2.sort());
 
         System.out.println("\nQuick Sort:");
+        System.out.println("Best Case O(nlog(n)): " + len * Math.log(len));
+        System.out.println("Average Case O(nlog(n)): " + len * Math.log(len));
+        System.out.println("Worst Case O(n^2): " + len * len);
         QuickSort toSort3 = new QuickSort(arr.clone());
         System.out.println(toSort3.sort());
+
+        double nFactorial = 1;
+        for (int i = 1; i <= len; i++) {
+            nFactorial = nFactorial * i;
+        }
+        System.out.println(nFactorial);
+
+        System.out.println("\nMonkey Sort:");
+        System.out.println("Best Case O(n): " + len);
+        System.out.println("Average Case O(n n!): " + String.format("%.3e", len * nFactorial));
+        System.out.println("Worst Case O(infinity): infinity");
+        MonkeySort toSort4 = new MonkeySort(arr.clone());
+        System.out.println(toSort4.sort());
     }
 }
