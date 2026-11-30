@@ -1,3 +1,4 @@
+
 # Sort Comparison
 
 ## What it is
@@ -26,3 +27,9 @@ Clone the github repo, and run the main.java file
 - My Java was kinda bad, so I used this project as an opportunity to brush up on my Java while making something
 - I often see the sorts in my instagram feed and have always wondered how the different sorts perform and wanted to see so for myself
 - Got bored of doing all the network stuff in python
+
+<img width="593" height="410" alt="Screenshot 2026-11-29 213655" src="https://github.com/user-attachments/assets/87f39cdb-97ca-4bcb-930e-72944048112f" />
+<img width="544" height="283" alt="Screenshot 2026-11-29 213705" src="https://github.com/user-attachments/assets/2000a497-ccfa-4f9b-a0b4-2fd037c58a98" />
+<img width="593" height="402" alt="Screenshot 2026-11-29 213741" src="https://github.com/user-attachments/assets/4dd13026-5eca-4ab5-831a-11281445f309" />
+<img width="589" height="318" alt="Screenshot 2026-11-29 213749" src="https://github.com/user-attachments/assets/b40ce2f4-a604-420b-8311-4c862056f0b8" />
+
