@@ -8,7 +8,7 @@ public class Main {
         Random rand;
         int len;
         String arrType;
-        SortingDetails sorted4 = null;
+        SortingDetails sorted6 = null;
         try (Scanner scanner = new Scanner(System.in)) {
             rand = new Random();
             System.out.print("Type of array (Random, Ascending, or Descending): ");
@@ -68,7 +68,15 @@ public class Main {
         System.out.println("Best Case O(nlog(n)): " + len * Math.log(len));
         System.out.println("Average Case O(nlog(n)): " + len * Math.log(len));
         System.out.println("Worst Case O(nlog(n)): " + len * Math.log(len));
-        MergeSort toSort5 = new MergeSort(arr.clone());
+        MergeSort toSort4 = new MergeSort(arr.clone());
+        SortingDetails sorted4 = toSort4.sort();
+        System.out.println(sorted4);
+
+        System.out.println("\nBubble Sort:");
+        System.out.println("Best Case O(n^2): " + len * len);
+        System.out.println("Average Case O(n^2): " + len * len);
+        System.out.println("Worst Case O(n^2): " + len * len);
+        BubbleSort toSort5 = new BubbleSort(arr.clone());
         SortingDetails sorted5 = toSort5.sort();
         System.out.println(sorted5);
 
@@ -81,10 +89,10 @@ public class Main {
         System.out.println("Best Case O(n): " + len);
         System.out.println("Average Case O(n n!): " + String.format("%.3e", len * nFactorial));
         System.out.println("Worst Case O(infinity): infinity");
-        MonkeySort toSort4 = new MonkeySort(arr.clone());
+        MonkeySort toSort6 = new MonkeySort(arr.clone());
         if (len < 12) {
-            sorted4 = toSort4.sort();
-            System.out.println(sorted4);
+            sorted6 = toSort6.sort();
+            System.out.println(sorted6);
         } else {
             System.out.println("Array too big for monkey sort");
         }
@@ -92,10 +100,11 @@ public class Main {
         System.out.println("-----------------------------");
         System.out.printf("\nInsertion Sort: " + "%11.5f", sorted.time() / 1000000);
         System.out.printf("\nSelection Sort: " + "%11.5f", sorted2.time() / 1000000);
+        System.out.printf("\nBubble Sort: " + "%14.5f", sorted5.time() / 1000000);
         System.out.printf("\nQuick Sort: " + "%15.5f", sorted3.time() / 1000000);
-        System.out.printf("\nMerge Sort: " + "%15.5f", sorted5.time() / 1000000);
-        if (len < 12 && sorted4 != null) {
-            System.out.printf("\nMonkey Sort: " + "%14.5f", sorted4.time() / 1000000);
+        System.out.printf("\nMerge Sort: " + "%15.5f", sorted4.time() / 1000000);
+        if (len < 12 && sorted6 != null) {
+            System.out.printf("\nMonkey Sort: " + "%14.5f", sorted6.time() / 1000000);
         }
     }
 }
